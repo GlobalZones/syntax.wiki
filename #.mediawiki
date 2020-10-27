@@ -57,6 +57,31 @@ __TOC__
 ===Delivery===
 ====Branching====
 ====Manuscript====
+
+Pola dari repositori yang diterapkan angka '''''[[sepuluh (10)|https://github.com/chetabahana/skema/wiki]]''''' ini terdiri dari ''[[8#Pola|delapan (8)]]'' tahapan dengan ''[[109#Pola|seratus sembilan (109)]]'' objek. Detil implementasinya bisa Anda ikuti pada uraian tentang ''[[Bagan#Pengembangan|bagan]]''.
+
+```
+id: 10
+
+---+-----+-----
+ 1 | 1   | 2
+---+-----+-----
+ 2 | 3   | 20
+---+-----+-----
+ 3 | 21  | 46
+---+-----+-----
+ 4 | 47  | 58
+---+-----+-----
+ 5 | 59  | 70
+---+-----+-----
+ 6 | 71  | 93
+---+-----+-----
+ 7 | 94  | 103
+---+-----+-----
+ 8 | 104 | 109
+---+-----+-----
+```
+
 ==''Referensi''==
 
 <table>
