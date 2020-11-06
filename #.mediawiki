@@ -19,7 +19,7 @@
   </tbody>
 </table>
 
-Berikut ini ''[[pemetaan (mapping)|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section]]'' formasi angka '''''[[Satu (1)|https://github.com/chetabahana/chetabahana.github.io/search?q=%22satu+%281%29%22&type=Wikis]]''''' kedalam [[piramida data|https://chetabahana.github.io/feed.json]] dari ''[[diagram|https://chetabahana.github.io/#chetabahana-skema?pad=1]]'' berupa [[konsep|https://github.com/MarketLeader/marketleader.github.io/wiki/Diagram-Alir]], detil ''[[bagan]]'' dan ''[[Diagram#modul|modul²]]'' yang dipakai sebagai dasar [[Programming#implementasi|pemrograman]].
+Berikut ini ''[[pemetaan (mapping)|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section]]'' formasi angka '''''[[Sepuluh (10)|https://github.com/chetabahana/chetabahana.github.io/search?q=%22satu+%281%29%22&type=Wikis]]''''' kedalam [[piramida data|https://chetabahana.github.io/feed.json]] dari ''[[diagram|https://chetabahana.github.io/#chetabahana-skema?pad=1]]'' berupa [[konsep|https://github.com/MarketLeader/marketleader.github.io/wiki/Diagram-Alir]], detil ''[[bagan]]'' dan ''[[Diagram#modul|modul²]]'' yang dipakai sebagai dasar [[Programming#implementasi|pemrograman]].
 
 __TOC__
 
